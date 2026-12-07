@@ -1,0 +1,90 @@
+{
+  "version": "v1",
+  "created_at": "2026-12-05T21:20:10+00:00",
+  "model": "forest",
+  "scaler": "none",
+  "selected_features": "all",
+  "feature_names_used": [
+    "zero__TotalBsmtSF",
+    "zero__GarageCars",
+    "num__OverallQual",
+    "num__GrLivArea",
+    "num__FirstFlrSF",
+    "num__YearBuilt",
+    "num__YrSold",
+    "num__FullBath",
+    "num__TotRmsAbvGrd",
+    "num__TotalSF",
+    "num__HouseAge",
+    "cat__Neighborhood_Blmngtn",
+    "cat__Neighborhood_BrDale",
+    "cat__Neighborhood_BrkSide",
+    "cat__Neighborhood_ClearCr",
+    "cat__Neighborhood_CollgCr",
+    "cat__Neighborhood_Crawfor",
+    "cat__Neighborhood_Edwards",
+    "cat__Neighborhood_Gilbert",
+    "cat__Neighborhood_IDOTRR",
+    "cat__Neighborhood_Mitchel",
+    "cat__Neighborhood_NAmes",
+    "cat__Neighborhood_NWAmes",
+    "cat__Neighborhood_NoRidge",
+    "cat__Neighborhood_NridgHt",
+    "cat__Neighborhood_OldTown",
+    "cat__Neighborhood_Other",
+    "cat__Neighborhood_SWISU",
+    "cat__Neighborhood_Sawyer",
+    "cat__Neighborhood_SawyerW",
+    "cat__Neighborhood_Somerst",
+    "cat__Neighborhood_StoneBr",
+    "cat__Neighborhood_Timber",
+    "cat__KitchenQual_Ex",
+    "cat__KitchenQual_Fa",
+    "cat__KitchenQual_Gd",
+    "cat__KitchenQual_TA",
+    "cat__CentralAir_N",
+    "cat__CentralAir_Y"
+  ],
+  "metrics_train": {
+    "mae": 7375.075981537136,
+    "rmse": 12760.043836884695,
+    "r2": 0.9729472996413686
+  },
+  "metrics_val": {
+    "mae": 16714.551418243096,
+    "rmse": 24787.654306947206,
+    "r2": 0.9021771810829605
+  },
+  "metrics_test": {
+    "mae": 17296.69925456621,
+    "rmse": 27006.509194904054,
+    "r2": 0.9041628037675221
+  },
+  "split_sizes": {
+    "train": 1022,
+    "val": 219,
+    "test": 219
+  },
+  "random_state": 42,
+  "sklearn_version": "1.9.1",
+  "pandas_version": "3.0.6",
+  "numpy_version": "2.5.4",
+  "joblib_version": "1.6.0",
+  "python_version": "3.14.8",
+  "reference": {
+    "row_index": [
+      365,
+      1331,
+      619,
+      1058,
+      81
+    ],
+    "predictions": [
+      110871.39,
+      136849.8,
+      310799.33,
+      349438.975,
+      172071.07
+    ]
+  }
+}

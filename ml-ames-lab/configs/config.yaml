@@ -1,0 +1,56 @@
+# Параметри експерименту. Усе, що можна змінити без правки коду, — тут.
+random_state: 42
+
+data:
+  source: openml            # openml | csv | synthetic (synthetic — лише для швидкої перевірки без інтернету)
+  csv_path: data/train.csv  # використовується, якщо source: csv
+  target: SalePrice
+
+split:                      # 70/15/15 = два послідовні train_test_split
+  val_size: 0.15
+  test_size: 0.15
+
+features:
+  numeric: [OverallQual, GrLivArea, FirstFlrSF, TotalBsmtSF, GarageCars,
+            YearBuilt, YrSold, FullBath, TotRmsAbvGrd]
+  categorical: [Neighborhood, KitchenQual, CentralAir]
+  zero_fill: [TotalBsmtSF, GarageCars]   # пропуск = «немає», заповнюється нулем
+  rare_column: Neighborhood
+  rare_threshold: 0.01                   # < 1 % train -> "Other"
+
+selection:
+  k: 15                                  # SelectKBest(f_regression, k=15)
+
+# Типовий варіант (для порівняння впливу нових ознак)
+model: ridge
+scaler: standard
+
+# Параметри моделей; ім'я моделі = ключ у фабриці
+models:
+  dummy:
+    strategy: median
+  ridge:
+    alpha: 10.0
+  forest:
+    n_estimators: 200
+    random_state: 42
+    # max_depth: 8        # розкоментувати, якщо модель перенавчена
+
+# Які варіанти порівнюються на валідації
+experiments:
+  scalers:
+    dummy: [none]
+    ridge: [standard, minmax, none]
+    forest: [none]
+  selection: [false, true]   # false = усі ознаки, true = SelectKBest
+
+artifacts:
+  dir: artifacts
+  version: v1
+
+outputs:
+  docs_dir: docs
+  figures_dir: docs/figures
+
+service:
+  max_batch: 100

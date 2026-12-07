@@ -1,0 +1,70 @@
+{
+  "feature_order": [
+    "OverallQual",
+    "GrLivArea",
+    "FirstFlrSF",
+    "TotalBsmtSF",
+    "GarageCars",
+    "YearBuilt",
+    "YrSold",
+    "FullBath",
+    "TotRmsAbvGrd",
+    "Neighborhood",
+    "KitchenQual",
+    "CentralAir"
+  ],
+  "feature_types": {
+    "OverallQual": "numeric",
+    "GrLivArea": "numeric",
+    "FirstFlrSF": "numeric",
+    "TotalBsmtSF": "numeric",
+    "GarageCars": "numeric",
+    "YearBuilt": "numeric",
+    "YrSold": "numeric",
+    "FullBath": "numeric",
+    "TotRmsAbvGrd": "numeric",
+    "Neighborhood": "categorical",
+    "KitchenQual": "categorical",
+    "CentralAir": "categorical"
+  },
+  "categorical_values": {
+    "Neighborhood": [
+      "Blmngtn",
+      "BrDale",
+      "BrkSide",
+      "ClearCr",
+      "CollgCr",
+      "Crawfor",
+      "Edwards",
+      "Gilbert",
+      "IDOTRR",
+      "Mitchel",
+      "NAmes",
+      "NWAmes",
+      "NoRidge",
+      "NridgHt",
+      "OldTown",
+      "Other",
+      "SWISU",
+      "Sawyer",
+      "SawyerW",
+      "Somerst",
+      "StoneBr",
+      "Timber"
+    ],
+    "KitchenQual": [
+      "Ex",
+      "Fa",
+      "Gd",
+      "TA"
+    ],
+    "CentralAir": [
+      "N",
+      "Y"
+    ]
+  },
+  "derived_features": [
+    "TotalSF",
+    "HouseAge"
+  ]
+}
